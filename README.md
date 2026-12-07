@@ -2,58 +2,47 @@
 
 ```js
 const davide = {
-    pronouns: "He" | "Him",
-    code: [Typescript, Python, Java, GoLang, HTML, CSS],
-    askMeAbout: ["web dev", "devops", "tech", "videomaker"],
-    technologies: {
-        backEnd: {
-            Java: ["Spring", "Qaurkus"],
-            Golang: []
-        },
-        webApp: {
-            Typescript: ["Angular"]
-        },
-        devOps: ["Docker🐳", "K8s", "Nginx"],
-        databases: ["mongo"]
+  pronouns: ["he", "him"],
+  code: ["TypeScript", "Python", "Java", "Go", "HTML", "CSS"],
+  askMeAbout: ["web dev", "devops", "tech", "videomaking"],
+  technologies: {
+    backEnd: {
+      java: ["Spring", "Quarkus"],
+      go: [],
     },
-    architecture: ["Serverless Architecture", "Progressive web applications", "Single page applications"],
-    funFact: "Sometimes problem is between chair and monitor"
+    webApp: {
+      typescript: ["Angular"],
+    },
+    devOps: ["Docker 🐳", "Kubernetes", "Nginx"],
+    databases: ["MongoDB"],
+  },
+  architecture: ["Serverless", "Progressive Web Apps", "Single Page Applications"],
+  funFact: "Sometimes the problem is between the chair and the monitor",
 };
 ```
 
-<h3>⚡GitHub Stats⚡</h3>
-<a href="https://github.com/davideginna/davideginna" align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=davideginna&layout=compact&theme=onedark" />
-</a>
-<br>
-<br>
-<a href="https://github.com/davideginna/davideginna" align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=davideginna&theme=onedark&show_icons=true" alt="scatolone's GitHub Stats" />
-</a>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,py,java,go,html,css,spring,angular,docker,kubernetes,nginx,mongodb" alt="Tecnologie" />
+</p>
+
+### ⚡ GitHub Stats ⚡
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=davideginna&theme=github_dark" alt="GitHub stats" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=davideginna&theme=github_dark" alt="Most used languages" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=davideginna&theme=onedark&hide_border=true" alt="GitHub streak" />
+</p>
 
 ---
 
 ### Contact me! 💬
 
-<a title="linkedin" targer="_blank" href="https://www.linkedin.com/in/davideginna/">
-<img src="https://github.com/davideginna/davideginna/assets/20647506/ac476d61-9537-40c4-948b-f120a78b88e2" alt="linkedin logo" width="32" height="32">
+<a title="LinkedIn" target="_blank" href="https://www.linkedin.com/in/davideginna/">
+  <img src="https://github.com/davideginna/davideginna/assets/20647506/ac476d61-9537-40c4-948b-f120a78b88e2" alt="LinkedIn" width="32" height="32" />
 </a>
-<a title="instagram" targer="_blank" href="https://www.instagram.com/scatolone_/">
-<img src="https://github.com/davideginna/davideginna/assets/20647506/c06495c1-8062-4315-a4b4-2b861327810b" alt="instagram logo" width="32" height="32">
+<a title="Instagram" target="_blank" href="https://www.instagram.com/scatolone_/">
+  <img src="https://github.com/davideginna/davideginna/assets/20647506/c06495c1-8062-4315-a4b4-2b861327810b" alt="Instagram" width="32" height="32" />
 </a>
-
-
-<!--
-**davideginna/davideginna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
